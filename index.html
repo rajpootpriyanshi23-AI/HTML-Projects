@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your name" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+
+        <br><br>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile" placeholder="Enter mobile number">
+
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+
+        <br><br>
+
+        <label>Gender:</label>
+
+        <input type="radio" name="gender" value="Male">
+        <label>Male</label>
+
+        <input type="radio" name="gender" value="Female">
+        <label>Female</label>
+
+        <input type="radio" name="gender" value="Other">
+        <label>Other</label>
+
+        <br><br>
+
+        <label>Select Course:</label>
+
+        <select name="course">
+
+            <option value="">Select Course</option>
+            <option value="BCA">BCA</option>
+            <option value="BBA">BBA</option>
+            <option value="BTech">B.Tech</option>
+            <option value="MCA">MCA</option>
+
+        </select>
+
+        <br><br>
+
+        <label>Skills:</label>
+
+        <input type="checkbox" name="skills" value="Java">
+        <label>Java</label>
+
+        <input type="checkbox" name="skills" value="C++">
+        <label>C++</label>
+
+        <input type="checkbox" name="skills" value="Python">
+        <label>Python</label>
+
+        <input type="checkbox" name="skills" value="SQL">
+        <label>SQL</label>
+
+        <br><br>
+
+        <label>Address:</label>
+
+        <br>
+
+        <textarea name="address" rows="4" cols="30"
+        placeholder="Enter your address"></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
